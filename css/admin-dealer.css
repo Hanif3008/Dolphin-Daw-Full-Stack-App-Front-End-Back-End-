@@ -1,0 +1,95 @@
+#admin-dealer table tbody tr td {
+  font-size: 12px;
+}
+#admin-dealer table tbody tr td button {
+  cursor: pointer;
+  background-color: #c9cdcf;
+}
+#admin-dealer table tbody tr td button ion-icon {
+  font-size: 14px;
+  color: red;
+}
+#admin-dealer table tbody tr td button:hover {
+  transform: scale(1.5);
+  transition: 0.3s ease-in-out;
+}
+
+.img-testimoni img {
+  width: 100px;
+}
+
+.lihat-selengkapnya a {
+  background-color: #fcb53b;
+  padding: 5px;
+  color: #1b262c;
+  font-weight: 600;
+  width: 150px;
+  text-align: center;
+}
+.lihat-selengkapnya a:hover {
+  background-color: #1b262c;
+  color: #c9cdcf;
+  transition: 0.2s ease-in-out;
+}
+.add-input-form textarea {
+  width: 100%;
+  height: 100px;
+  padding: 10px;
+}
+
+.search-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 15px;
+  /* background: #f9f9f9; */
+  border-radius: 8px;
+  /* border: 1px solid #eee; */
+  width: 100%;
+}
+
+#searchDealer {
+  padding: 12px;
+  width: 100%;
+  /* max-width: 400px; */
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+#searchDealer:focus {
+  outline: none;
+  border-color: #4caf50;
+}
+
+.btn-delete {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: red;
+}
+
+.search-bar button {
+  padding: 12px 20px;
+  background: #1b262c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.search-bar button:hover {
+  background: #c9cdcf;
+  color: #1b262c;
+}
+
+.highlight {
+  background-color: yellow;
+  font-weight: bold;
+  padding: 2px 0;
+  border-radius: 3px;
+}
